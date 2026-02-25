@@ -1,0 +1,534 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== Common Header Styles ===== */
+.header,
+.header1 {
+    margin-top: 5px;
+    border-bottom: 2px solid #dedede;
+    background-color: #f5f5f5;
+}
+
+
+/* ===== Center Wrapper ===== */
+.headercenter,
+.header1center {
+    width: 50%;
+    margin: 0 auto;
+}
+
+/* ===== First Header Menu ===== */
+.header ul {
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    gap: 10px;
+}
+
+.header ul li {
+    border: 1px solid wheat;
+    padding: 8px 15px;
+}
+
+/* ===== Second Header Menu ===== */
+.header1 ul {
+    height: 70px;
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.header1 ul li {
+    flex: 1;
+    /* 👈 width auto equal */
+    height: 70px;
+    font-weight: bold;
+    font-size: 15px;
+    background-color: whitesmoke;
+    border: 1px solid wheat;
+    border-radius: 4px;
+
+    /* Perfect center */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* MAIN WRAPPER */
+.main-hero {
+    width: 65%;
+    margin: 40px auto;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+
+}
+
+/* LEFT BIG CARD */
+.herosection {
+    width: 65%;
+}
+
+.cardorange {
+    border-radius: 6px;
+    overflow: hidden;
+
+}
+
+.cardorange img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.cardtext {
+    background: #ee6b2f;
+    padding: 25px;
+    color: #fff;
+}
+
+.cardtext h4 {
+    font-size: 25px;
+}
+
+.cardtext p {
+    font-size: 20px;
+    color: black;
+    padding-top: 10px;
+}
+
+/* RIGHT SMALL CARDS */
+.herosection1 {
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Small cards */
+.cardpink,
+.cardbrown {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.cardpink img,
+.cardbrown img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Text */
+.pinktext,
+.browntext {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.pinktext {
+    background-color: #313131;
+}
+
+.browntext {
+    background-color: #4dad5b;
+}
+
+/* Hero Section Layout */
+.herosection2 {
+    width: 62%;
+    margin: 0 auto;
+    display: flex;
+    gap: 20px;
+
+}
+
+/* Card Images */
+.cardblack img,
+.cardgreen img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card Text */
+.blacktext,
+.greentext {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    /* thora smooth look */
+    color: #fff;
+    /* dark bg pe readable */
+
+}
+
+.cardblack,
+.cardgreen {
+    flex: 1;
+    /* ⭐ ye width barhata hai */
+}
+
+.cardblack,
+.cardgreen {
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+/* Background Colors */
+.blacktext {
+    background-color: #855ac9;
+}
+
+.greentext {
+    background-color: #C7AA79;
+}
+
+.maincards {
+    display: flex;
+    gap: 0;
+    margin-top: 30px;
+}
+
+.card {
+    width: 400px;
+    height: 350px;
+    border: 4px solid black;
+    margin: 0;
+}
+
+.card img {
+    background: #616161;
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+.cardtext {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #313131;
+    color: #fff;
+}
+
+.card1 {
+    width: 400px;
+    height: 350px;
+    border: 4px solid black;
+    margin: 0;
+}
+
+.card1 img {
+    background: #616161;
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+.card1text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #313131;
+    color: #fff;
+}
+
+.card2 {
+    width: 400px;
+    height: 350px;
+    border: 4px solid black;
+    margin: 0px;
+}
+
+.card2 img {
+    background: #616161;
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+.card2text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #313131;
+    color: #fff;
+}
+
+.card3 {
+    width: 400px;
+    height: 350px;
+    border: 4px solid black;
+    margin: 0px;
+}
+
+.card3 img {
+    background: #616161;
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+.card3text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #313131;
+    color: #fff;
+}
+
+.card4 {
+    width: 400px;
+    height: 350px;
+    border: 4px solid black;
+    margin: 0px;
+}
+
+.card4 img {
+    background: #616161;
+    width: 100%;
+    height: 250px;
+    display: block;
+}
+
+.card4text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    background: #313131;
+    color: #fff;
+}
+
+/* Hero Section Layout */
+.maincontainer {
+    width: 62%;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+    /* ✅ space khatam */
+    margin-top: 30px;
+}
+
+/* Card Images */
+.cardlightbrown img,
+.cardYellow img,
+.cardwangan img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card Text */
+.lightbrowntext,
+.yellowtext,
+.wangantext {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    /* thora smooth look */
+    color: #fff;
+    /* dark bg pe readable */
+
+}
+
+.cardlightbrown,
+.cardYellow,
+.cardwangan {
+    height: 500px;
+    flex: 1;
+    margin: 0;
+    border-radius: 6px;
+    overflow: hidden;
+    /* ensure no extra gap */
+}
+
+/* Background Colors */
+.lightbrowntext {
+    background-color: #C7AA79;
+}
+
+.yellowtext {
+    background-color: #e6bc2f;
+}
+
+.wangantext {
+    background-color: #734bb2;
+}
+
+.lightbrowntext p {
+    padding-top: 10px;
+    color: #313131;
+}
+
+.yellowtext p {
+    padding-top: 10px;
+    color: #313131;
+}
+
+.wangantext p {
+    padding-top: 10px;
+    color: #313131;
+}
+
+.maincontainer1 {
+    width: 62%;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+    margin-bottom: 50px;
+
+}
+
+/* Card Images */
+.cardnaveyblue img,
+.cardgrayblack img,
+.cardblu img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Card Text */
+.naveybluetext,
+.grayblacktext,
+.bluetext {
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+    /* thora smooth look */
+    color: #fff;
+    /* dark bg pe readable */
+
+}
+
+.cardnaveyblue,
+.cardgrayblack,
+.cardblue {
+    height: 500px;
+    flex: 1;
+    margin: 0;
+    border-radius: 6px;
+    overflow: hidden;
+    /* ensure no extra gap */
+}
+
+/* Background Colors */
+.naveybluetext {
+    background-color: #30a7d7;
+}
+
+.grayblacktext {
+    background-color: #313131;
+}
+
+.bluetext {
+    background-color: #1b53ba;
+}
+
+.naveybluetext p {
+    padding-top: 10px;
+    color: #313131;
+}
+
+.grayblacktext p {
+    padding-top: 10px;
+    color: white;
+}
+
+.bluetext p {
+    padding-top: 10px;
+    color: #313131;
+}
+
+.footer {
+    background: #1f1f1f;
+    color: #fff;
+    padding: 40px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-top {
+    width: 70%;
+    margin: auto;
+    display: flex;
+    gap: 50px;
+    border-bottom: 1px solid #444;
+    padding-bottom: 40px;
+}
+
+.signup input,
+.signup select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.signup .row {
+    display: flex;
+    gap: 10px;
+}
+
+.signup button {
+    background: #777;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    width: 150px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.checkboxes label {
+    display: block;
+    margin: 10px 0;
+}
+
+.footer-bottom {
+    width: 70%;
+    margin: 40px auto 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-col h3 {
+    margin-bottom: 10px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin: 6px 0;
+}
+
+.footer-col.right img {
+    
+    width: 120px;
+    margin-bottom: 10px;
+}
+.footer-col right p{
+    padding-top: 10px;
+}
